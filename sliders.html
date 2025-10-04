@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <section>
+    <img class="mySlides" src="1755866411-screenshot-2025-08-22-at-8-39-45-am-68a8651851a58.avif" alt="Daniela Avanzini" width="400">
+    <img class="mySlides" src="download (1).jpeg" alt="Megan Skiendel" width="400">
+    <img class="mySlides" src="download (2).jpeg" alt="Lara Raj" width="400">
+    <img class="mySlides" src="download (3).jpeg" alt="Yoonchae Jeung" width="400">
+    <img class="mySlides" src="download (7).jpeg" alt="Manon Bannerman" width="400">
+    <img class="mySlides" src="download.jpeg" alt="Sophia Laforteza" width="400">
+    </section>
+    
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";  
+            }
+            myIndex++;
+            if (myIndex > x.length) {myIndex = 1}
+            x[myIndex-1].style.display = "block";
+            setTimeout(carousel, 3000); 
+        }
+    </script>
+</body>
+</html>
